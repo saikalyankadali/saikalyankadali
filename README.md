@@ -5,13 +5,13 @@
 **.NET Full Stack Developer · Enterprise Reporting · AI Developer Tools**
 
 <p align="center">
-  <a href="https://saikalyankadali.github.io"><img src="https://cdn.simpleicons.org/googlechrome/E84B00" width="32" alt="Portfolio" /></a>
+  <a href="https://saikalyankadali.github.io"><img src="https://img.icons8.com/?size=100&id=Tdf4P0IBMUGA&format=png&color=000000" width="32" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/sai-kalyan-kadali-b58312126/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/sai-kalyan-kadali-b58312126/"><img src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000" width="32" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://programmingwithkalyan.blogspot.com"><img src="https://cdn.simpleicons.org/blogger/FF5722" width="32" alt="Blog" /></a>
+  <a href="https://programmingwithkalyan.blogspot.com"><img src="https://img.icons8.com/?size=100&id=cXYUoqPdbtbr&format=png&color=000000" width="32" alt="Blog" /></a>
   &nbsp;
-  <a href="mailto:saikalyankadali@gmail.com"><img src="https://cdn.simpleicons.org/gmail/E84B00" width="32" alt="Email" /></a>
+  <a href="mailto:saikalyankadali@gmail.com"><img src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000" width="32" alt="Email" /></a>
 </p>
 
 </div>
@@ -34,7 +34,7 @@ I'm a .NET full stack developer with over five years of experience building ente
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
-  <img src="https://cdn.simpleicons.org/csharp/239120" width="36" alt="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/csharp.svg" width="36" alt="C#" />
   <img src="https://cdn.simpleicons.org/typescript/3178C6" width="36" alt="TypeScript" />
   <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="36" alt="JavaScript" />
   <img src="https://cdn.simpleicons.org/php/777BB4" width="36" alt="PHP" />
@@ -45,7 +45,7 @@ I'm a .NET full stack developer with over five years of experience building ente
 <p align="center"><b>Backend</b></p>
 <p align="center">
   <img src="https://cdn.simpleicons.org/dotnet/512BD4" width="36" alt=".NET" />
-  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" width="36" alt="SQL Server" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-sql-server.svg" width="36" alt="SQL Server" />
   <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="36" alt="PostgreSQL" />
 </p>
 
@@ -53,7 +53,7 @@ I'm a .NET full stack developer with over five years of experience building ente
 <p align="center">
   <img src="https://cdn.simpleicons.org/angular/DD0031" width="36" alt="Angular" />
   <img src="https://cdn.simpleicons.org/html5/E34F26" width="36" alt="HTML5" />
-  <img src="https://cdn.simpleicons.org/css3/1572B6" width="36" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/css3.svg" width="36" alt="CSS3" />
   <img src="https://cdn.simpleicons.org/sass/CC6699" width="36" alt="SCSS" />
   <img src="https://cdn.simpleicons.org/jquery/0769AD" width="36" alt="jQuery" />
 </p>
@@ -63,8 +63,8 @@ I'm a .NET full stack developer with over five years of experience building ente
   <img src="https://cdn.simpleicons.org/docker/2496ED" width="36" alt="Docker" />
   <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="36" alt="Kubernetes" />
   <img src="https://cdn.simpleicons.org/jenkins/D24939" width="36" alt="Jenkins" />
-  <img src="https://cdn.simpleicons.org/microsoftazure/0078D4" width="36" alt="Azure" />
-  <img src="https://cdn.simpleicons.org/amazonaws/232F3E" width="36" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-azure.svg" width="36" alt="Azure" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/aws-color.svg" width="36" alt="AWS" />
   <img src="https://cdn.simpleicons.org/git/F05032" width="36" alt="Git" />
   <img src="https://cdn.simpleicons.org/github/181717" width="36" alt="GitHub" />
 </p>
@@ -119,13 +119,13 @@ I'm a .NET full stack developer with over five years of experience building ente
 ## Connect With Me
 
 <p align="center">
-  <a href="https://saikalyankadali.github.io"><img src="https://cdn.simpleicons.org/googlechrome/E84B00" width="36" alt="Portfolio" /></a>
+  <a href="https://saikalyankadali.github.io"><img src="https://img.icons8.com/?size=100&id=Tdf4P0IBMUGA&format=png&color=000000" width="36" alt="Portfolio" /></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/sai-kalyan-kadali-b58312126/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="36" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/sai-kalyan-kadali-b58312126/"><img src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000" width="36" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
-  <a href="https://programmingwithkalyan.blogspot.com"><img src="https://cdn.simpleicons.org/blogger/FF5722" width="36" alt="Blog" /></a>
+  <a href="https://programmingwithkalyan.blogspot.com"><img src="https://img.icons8.com/?size=100&id=cXYUoqPdbtbr&format=png&color=000000" width="36" alt="Blog" /></a>
   &nbsp;&nbsp;
-  <a href="mailto:saikalyankadali@gmail.com"><img src="https://cdn.simpleicons.org/gmail/E84B00" width="36" alt="Email" /></a>
+  <a href="mailto:saikalyankadali@gmail.com"><img src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000" width="36" alt="Email" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/saikalyankadali"><img src="https://cdn.simpleicons.org/github/181717" width="36" alt="GitHub" /></a>
 </p>
