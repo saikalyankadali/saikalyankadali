@@ -107,9 +107,6 @@ I'm a .NET full stack developer with over five years of experience building ente
 
 <div align="center">
 
-<img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=saikalyankadali&show_icons=true&hide_border=true&title_color=E84B00&icon_color=E84B00&text_color=17191D&bg_color=FFFFFF" />
-<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saikalyankadali&layout=compact&hide_border=true&title_color=E84B00&text_color=17191D&bg_color=FFFFFF" />
-
 <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=saikalyankadali&hide_border=true&ring=E84B00&fire=E84B00&currStreakLabel=E84B00&background=FFFFFF&stroke=E6E8EB&sideNums=17191D&currStreakNum=17191D&sideLabels=69717B&dates=69717B" />
 
 </div>
